@@ -1,5 +1,5 @@
 id,name,provider,rocket,pad,net,status,window_start,window_end,net_precision
-e2523821-9760-4cb4-ad1f-7ce2e30419bd,Kuaizhou 11 | Unknown Payload,ExPace,Kuaizhou 11,"Launch Area 95A (Jiuquan Satellite Launch Center, People's Republic of China)",2026-12-02T11:55:00Z,Go,2026-12-02T11:48:00Z,2026-12-02T12:33:00Z,Hour
+e2523821-9760-4cb4-ad1f-7ce2e30419bd,Kuaizhou 11 | DEAR-6 & DEAR-11,ExPace,Kuaizhou 11,"Launch Area 95A (Jiuquan Satellite Launch Center, People's Republic of China)",2026-12-02T11:56:00Z,Success,2026-12-02T11:48:00Z,2026-12-02T12:33:00Z,Minute
 8bf5f61e-a7e1-41e6-aede-7b87e4beebab,Falcon 9 Block 5 | CHORUS,SpaceX,Falcon 9 Block 5,"Space Launch Complex 40 (Cape Canaveral SFS, FL, USA)",2026-12-04T12:55:00Z,Go,2026-12-04T12:55:00Z,2026-12-04T13:24:00Z,Minute
 5591cfa3-6336-41ab-a37a-7c57aa28ab5f,Falcon 9 Block 5 | NROL-132,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2026-12-04T20:02:00Z,Go,2026-12-04T20:02:00Z,2026-12-04T23:02:00Z,Minute
 b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c,Falcon 9 Block 5 | OneWeb 21,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2026-12-06T15:44:00Z,TBC,2026-12-06T15:44:00Z,2026-12-06T16:48:00Z,Minute
