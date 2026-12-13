@@ -1,5 +1,5 @@
 id,name,provider,rocket,pad,net,status,window_start,window_end,net_precision
-548df42c-ae26-4cc9-921a-f0042941911a,Electron | BlackSky Gen-3 6,Rocket Lab,Electron,"Unknown Pad (Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand)",2026-12-13T12:15:00Z,Go,2026-12-13T12:15:00Z,2026-12-13T14:35:00Z,Hour
+548df42c-ae26-4cc9-921a-f0042941911a,Electron | BlackSky Gen-3 6,Rocket Lab,Electron,"Unknown Pad (Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand)",2026-12-13T12:45:00Z,Go,2026-12-13T12:15:00Z,2026-12-13T14:35:00Z,Minute
 204d06d4-dc38-4551-9f8b-129db30504c5,Falcon 9 Block 5 | USSF-321,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2026-12-14T00:11:00Z,Go,2026-12-14T00:11:00Z,2026-12-14T04:11:00Z,Minute
 5ce59e3a-c343-430f-ae4e-e608ba536754,Long March 12 | SatNet LEO Group TBD?,China Aerospace Science and Technology Corporation,Long March 12,"Commercial LC-2 (Wenchang Space Launch Site, People's Republic of China)",2026-12-14T07:25:00Z,Go,2026-12-14T07:18:00Z,2026-12-14T07:48:00Z,Hour
 04522dea-1450-48f5-bc9d-2d7f1e637f9b,HASTE | Blizzard,Rocket Lab,Electron,"Rocket Lab Launch Complex 2 (Launch Area 0 C) (Wallops Flight Facility, Virginia, USA)",2026-12-14T17:30:00Z,Go,2026-12-14T17:30:00Z,2026-12-14T23:15:00Z,Hour
