@@ -1,5 +1,4 @@
 id,name,provider,rocket,pad,net,status,window_start,window_end,net_precision
-548df42c-ae26-4cc9-921a-f0042941911a,Electron | Insight In Shining Armor (BlackSky Gen-3 6),Rocket Lab,Electron,"Rocket Lab Launch Complex 1A (Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand)",2026-12-14T12:34:00Z,Success,2026-12-14T11:45:00Z,2026-12-14T14:35:00Z,Minute
 987c220c-0e1f-41ed-95b4-5980efa8e907,Kinetica 1 | Unknown Payload,CAS Space,Kinetica 1,Yellow Sea (launch location 6) (Haiyang Oriental Spaceport),2026-12-16T03:15:00Z,Go,2026-12-16T03:11:00Z,2026-12-16T04:26:00Z,Hour
 04522dea-1450-48f5-bc9d-2d7f1e637f9b,HASTE | Blizzard,Rocket Lab,Electron,"Rocket Lab Launch Complex 2 (Launch Area 0 C) (Wallops Flight Facility, Virginia, USA)",2026-12-16T17:30:00Z,Go,2026-12-16T17:30:00Z,2026-12-16T23:15:00Z,Hour
 05ffd064-8ad7-417e-a36c-905f046c602f,Falcon 9 Block 5 | USSF-491,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2026-12-17T02:21:00Z,Go,2026-12-17T02:21:00Z,2026-12-17T06:21:00Z,Minute
@@ -10,7 +9,7 @@ id,name,provider,rocket,pad,net,status,window_start,window_end,net_precision
 82873f6f-dc68-46bd-a3cb-456a3871ed27,Starship | Starlink Group 31-3 (Starship Flight 16),SpaceX,Starship V3,"Orbital Launch Pad 2 (SpaceX Starbase, TX, USA)",2026-12-20T21:00:00Z,TBC,2026-12-20T21:00:00Z,2026-12-20T22:15:00Z,Minute
 b6d8c3ba-e676-4366-b3fe-5769486a91ce,Long March 8A | SatNet LEO Group TBD?,China Aerospace Science and Technology Corporation,Long March 8A,"Commercial LC-1 (Wenchang Space Launch Site, People's Republic of China)",2026-12-20T23:00:00Z,TBC,2026-12-20T23:00:00Z,2026-12-21T02:00:00Z,Hour
 935c53f8-218c-425f-9644-6d083e9aa2fc,Falcon 9 Block 5 | Starlink Group 15-19,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2026-12-22T20:16:00Z,Go,2026-12-22T20:16:00Z,2026-12-23T00:16:00Z,Minute
-912a8aee-8fc2-47b4-81a5-040fa0e0a36f,Vega-C | IRIDE 1,Avio S.p.A,Vega-C,"Ariane Launch Area 1 (ELV) (Guiana Space Centre, French Guiana)",2026-12-23T09:44:00Z,Go,2026-12-23T09:44:00Z,2026-12-23T09:44:00Z,Minute
+912a8aee-8fc2-47b4-81a5-040fa0e0a36f,Vega-C | IRIDE 1,Avio S.p.A,Vega-C,"Ariane Launch Area 1 (ELV) (Guiana Space Centre, French Guiana)",2026-12-23T09:44:25Z,Go,2026-12-23T09:44:25Z,2026-12-23T09:44:25Z,Second
 e61d353c-db55-4a57-8184-0fab187231e6,Falcon 9 Block 5 | Globalstar 2-R Mission 2 (x 9),SpaceX,Falcon 9 Block 5,"Space Launch Complex 40 (Cape Canaveral SFS, FL, USA)",2026-12-31T00:00:00Z,TBD,2026-12-31T00:00:00Z,2026-12-31T00:00:00Z,Month
 5aa3575e-f3ff-48ec-969f-e7e4c669f866,Electron | BlackSky Gen-3 7,Rocket Lab,Electron,"Unknown Pad (Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand)",2026-12-31T00:00:00Z,TBD,2026-12-31T00:00:00Z,2026-12-31T00:00:00Z,Quarter 4
 2d0472b9-463d-49c8-afb1-7925e49a3368,Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer A,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2026-12-31T00:00:00Z,TBD,2026-12-31T00:00:00Z,2026-12-31T00:00:00Z,Quarter 4
@@ -99,3 +98,4 @@ a8c191e1-b231-4b2e-aefd-5e8ad55c7a82,Miura 5 | Maiden Flight,Payload Aerospace S
 c75c006e-43f7-4abd-9c48-2252c2284586,Falcon 9 Block 5 | USSF-149,SpaceX,Falcon 9 Block 5,"Unknown Pad (Cape Canaveral SFS, FL, USA)",2027-06-30T00:00:00Z,TBD,2027-06-30T00:00:00Z,2027-06-30T00:00:00Z,Fiscal Year
 11e5e716-ba29-4472-815b-0ebf4a126c6e,Falcon Heavy | NROL-86,SpaceX,Falcon Heavy,"Launch Complex 39A (Kennedy Space Center, FL, USA)",2027-06-30T00:00:00Z,TBD,2027-06-30T00:00:00Z,2027-06-30T00:00:00Z,Fiscal Year
 1c4ac109-3f35-42a0-9105-3205ae4a38d4,Falcon Heavy | USSF-155,SpaceX,Falcon Heavy,"Launch Complex 39A (Kennedy Space Center, FL, USA)",2027-06-30T00:00:00Z,TBD,2027-06-30T00:00:00Z,2027-06-30T00:00:00Z,Fiscal Year
+06648c69-704b-439b-bcf5-cb394809b3b0,Falcon Heavy | WGS-12 (USSF-206),SpaceX,Falcon Heavy,"Launch Complex 39A (Kennedy Space Center, FL, USA)",2027-06-30T00:00:00Z,TBD,2027-06-30T00:00:00Z,2027-06-30T00:00:00Z,Fiscal Year
