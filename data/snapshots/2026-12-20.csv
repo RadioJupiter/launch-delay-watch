@@ -1,7 +1,7 @@
 id,name,provider,rocket,pad,net,status,window_start,window_end,net_precision
-82873f6f-dc68-46bd-a3cb-456a3871ed27,Starship | Starlink Group 31-3 (Starship Flight 16),SpaceX,Starship V3,"Orbital Launch Pad 2 (SpaceX Starbase, TX, USA)",2026-12-20T21:01:29Z,Go,2026-12-20T21:00:00Z,2026-12-20T22:15:00Z,Second
 b6d8c3ba-e676-4366-b3fe-5769486a91ce,Long March 8A | SatNet LEO Group TBD?,China Aerospace Science and Technology Corporation,Long March 8A,"Commercial LC-1 (Wenchang Space Launch Site, People's Republic of China)",2026-12-21T00:40:00Z,Go,2026-12-21T00:35:00Z,2026-12-21T01:00:00Z,Hour
 ee7f3050-0123-4b3b-a7c7-514a9745f8fb,Kuaizhou 11 | Unknown Payload,ExPace,Kuaizhou 11,"Launch Area 95A (Jiuquan Satellite Launch Center, People's Republic of China)",2026-12-21T18:35:00Z,Go,2026-12-21T18:28:00Z,2026-12-21T18:50:00Z,Hour
+82873f6f-dc68-46bd-a3cb-456a3871ed27,Starship | Starlink Group 31-3 (Starship Flight 16),SpaceX,Starship V3,"Orbital Launch Pad 2 (SpaceX Starbase, TX, USA)",2026-12-21T21:00:00Z,Go,2026-12-21T21:00:00Z,2026-12-21T22:15:00Z,Minute
 22e117bf-041c-49d5-9d09-7b180036e143,Ariane 62 | Metop-SG B1,Arianespace,Ariane 62,"Ariane Launch Area 4 (Guiana Space Centre, French Guiana)",2026-12-22T00:36:00Z,Go,2026-12-22T00:36:00Z,2026-12-22T00:36:00Z,Minute
 599ba2df-7483-4b2f-a083-2b5ddc06e069,Electron | LOX'd & Loaded (LOXSAT 1),Rocket Lab,Electron,"Unknown Pad (Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand)",2026-12-22T01:45:00Z,Go,2026-12-22T01:45:00Z,2026-12-22T01:45:00Z,Minute
 912a8aee-8fc2-47b4-81a5-040fa0e0a36f,Vega-C | IRIDE 1,Avio S.p.A,Vega-C,"Ariane Launch Area 1 (ELV) (Guiana Space Centre, French Guiana)",2026-12-23T09:44:25Z,Go,2026-12-23T09:44:25Z,2026-12-23T09:44:25Z,Second
