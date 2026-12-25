@@ -1,6 +1,6 @@
 id,name,provider,rocket,pad,net,status,window_start,window_end,net_precision
 517a5db1-26e7-499c-9b1b-67a81d88e7bd,Long March 4B | Unknown Payload,China Aerospace Science and Technology Corporation,Long March 4B,"Launch Area 94 (SLS-2 / 603) (Jiuquan Satellite Launch Center, People's Republic of China)",2026-12-26T11:40:00Z,Go,2026-12-26T11:32:00Z,2026-12-26T11:54:00Z,Hour
-3cdb9dee-b5cb-406c-bbd1-06a219930fb7,Falcon 9 Block 5 | Starlink Group 15-21,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2026-12-26T19:18:00Z,Go,2026-12-26T19:18:00Z,2026-12-26T23:18:00Z,Minute
+3cdb9dee-b5cb-406c-bbd1-06a219930fb7,Falcon 9 Block 5 | Starlink Group 15-21,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2026-12-26T20:00:00Z,Go,2026-12-26T19:18:00Z,2026-12-26T23:18:00Z,Second
 fa12ae06-9a43-447b-836b-977e5a3fdc97,Smart Dragon 3 | Geely Constellation Group 07?,China Rocket Co. Ltd.,Smart Dragon 3,Haiyang offshore launch location (Haiyang Oriental Spaceport),2026-12-27T00:50:00Z,Go,2026-12-27T00:41:00Z,2026-12-27T01:02:00Z,Hour
 5aa3575e-f3ff-48ec-969f-e7e4c669f866,Electron | BlackSky Gen-3 7,Rocket Lab,Electron,"Unknown Pad (Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand)",2026-12-27T12:15:00Z,Go,2026-12-27T12:15:00Z,2026-12-27T15:00:00Z,Hour
 912a8aee-8fc2-47b4-81a5-040fa0e0a36f,Vega-C | IRIDE 1,Avio S.p.A,Vega-C,"Ariane Launch Area 1 (ELV) (Guiana Space Centre, French Guiana)",2026-12-28T09:44:25Z,Go,2026-12-28T09:44:25Z,2026-12-28T09:44:25Z,Second
