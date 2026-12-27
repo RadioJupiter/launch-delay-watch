@@ -1,5 +1,4 @@
 id,name,provider,rocket,pad,net,status,window_start,window_end,net_precision
-3cdb9dee-b5cb-406c-bbd1-06a219930fb7,Falcon 9 Block 5 | Starlink Group 15-21,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2026-12-26T22:28:02Z,Success,2026-12-26T19:18:00Z,2026-12-26T23:18:00Z,Second
 fa12ae06-9a43-447b-836b-977e5a3fdc97,Smart Dragon 3 | Geely Constellation Group 07,China Rocket Co. Ltd.,Smart Dragon 3,Haiyang offshore launch location (Haiyang Oriental Spaceport),2026-12-27T00:51:00Z,Success,2026-12-27T00:41:00Z,2026-12-27T01:02:00Z,Minute
 5aa3575e-f3ff-48ec-969f-e7e4c669f866,Electron | The Fast And The Curious (BlackSky Gen-3 7),Rocket Lab,Electron,"Rocket Lab Launch Complex 1A (Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand)",2026-12-27T13:56:00Z,Success,2026-12-27T12:15:00Z,2026-12-27T15:00:00Z,Minute
 912a8aee-8fc2-47b4-81a5-040fa0e0a36f,Vega-C | IRIDE 1,Avio S.p.A,Vega-C,"Ariane Launch Area 1 (ELV) (Guiana Space Centre, French Guiana)",2026-12-28T09:44:25Z,Go,2026-12-28T09:44:25Z,2026-12-28T09:44:25Z,Second
@@ -99,3 +98,4 @@ c5ebc8b1-ae7f-4e8d-8619-99bbe0d8025a,New Glenn | Blue Moon Pathfinder Mission 2 
 86d2e053-fb3d-4884-8f47-62527e104d4c,Ariane 6 | NEXUS-1,Arianespace,Ariane 6,"Ariane Launch Area 4 (Guiana Space Centre, French Guiana)",2027-12-31T00:00:00Z,TBD,2027-12-31T00:00:00Z,2027-12-31T00:00:00Z,Year Half 2
 97a7bd4f-c850-46d5-88f3-39e0834e03fd,Falcon 9 Block 5 | Al Yah 4,SpaceX,Falcon 9 Block 5,"Unknown Pad (Cape Canaveral SFS, FL, USA)",2027-12-31T00:00:00Z,TBD,2027-12-31T00:00:00Z,2027-12-31T00:00:00Z,Year Half 2
 4548bcd5-4e69-46f7-a40e-d4717a0949f8,Falcon 9 Block 5 | FOO Fighter (F2),SpaceX,Falcon 9 Block 5,"Unknown Pad (Cape Canaveral SFS, FL, USA)",2027-12-31T00:00:00Z,TBD,2027-12-31T00:00:00Z,2027-12-31T00:00:00Z,Year Half 2
+67787be2-7b6b-44df-ab10-8c828900868b,Falcon 9 Block 5 | GEO-KOMPSAT-3,SpaceX,Falcon 9 Block 5,"Unknown Pad (Cape Canaveral SFS, FL, USA)",2027-12-31T00:00:00Z,TBD,2027-12-31T00:00:00Z,2027-12-31T00:00:00Z,Year Half 2
