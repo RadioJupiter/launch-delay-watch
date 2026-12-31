@@ -1,5 +1,5 @@
 id,name,provider,rocket,pad,net,status,window_start,window_end,net_precision
-c277ebf9-3ce3-49d6-b212-2f350a2b89ee,Falcon 9 Block 5 | Amazon Leo (LF-05),SpaceX,Falcon 9 Block 5,"Space Launch Complex 40 (Cape Canaveral SFS, FL, USA)",2027-01-07T23:49:00Z,TBC,2027-01-07T23:49:00Z,2027-01-08T03:06:00Z,Minute
+c277ebf9-3ce3-49d6-b212-2f350a2b89ee,Falcon 9 Block 5 | Amazon Leo (LF-05),SpaceX,Falcon 9 Block 5,"Space Launch Complex 40 (Cape Canaveral SFS, FL, USA)",2027-01-07T23:59:00Z,Go,2027-01-07T23:59:00Z,2027-01-08T04:10:00Z,Minute
 0825dab9-0f0f-4855-818e-3e88038d5799,Falcon 9 Block 5 | USSF-494,SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2027-01-08T23:02:00Z,Go,2027-01-08T23:02:00Z,2027-01-09T03:02:00Z,Minute
 5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb,"Falcon 9 Block 5 | USSF-xxx (""R-10"")",SpaceX,Falcon 9 Block 5,"Space Launch Complex 4E (Vandenberg SFB, CA, USA)",2027-01-10T02:45:00Z,TBC,2027-01-10T02:45:00Z,2027-01-10T06:45:00Z,Minute
 21561fba-dc41-41b3-9d18-e13339fc3396,H3-30 | IGS Optical Time Diversification 1,Mitsubishi Heavy Industries,H3-30,"Yoshinobu Launch Complex LP-2 (Tanegashima Space Center, Japan)",2027-01-10T23:00:00Z,Go,2027-01-10T23:00:00Z,2027-01-11T01:00:00Z,Minute
